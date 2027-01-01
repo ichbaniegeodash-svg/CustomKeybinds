@@ -327,11 +327,12 @@ struct $modify(UILayer) {
         );
     }
 
-    static inline bool allowKeyDownThrough = false;
+    static inline bool allowKeyDownThrough = false 
+        /*
     void handleKeypress(cocos2d::enumKeyCodes key, bool down, double timestamp) {
         if (key == enumKeyCodes::KEY_Escape || allowKeyDownThrough) {
             UILayer::handleKeypress(key, down, timestamp);
             allowKeyDownThrough = false;
         }
     }
-};
+    */
