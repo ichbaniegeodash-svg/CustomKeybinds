@@ -107,9 +107,7 @@ struct $modify(PauseLayer) {
 };
 
 struct $modify(UILayer) {
-    static void onModify(auto& self) {
-        (void)self.setHookPriority("UILayer::handleKeypress", Priority::Late);
-    }
+    static void onModify(auto& self) {}
 
     static inline int platformButton() {
         return 1;
