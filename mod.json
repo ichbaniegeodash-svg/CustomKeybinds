@@ -1,13 +1,13 @@
 {
-	"geode": "5.9.0",
+	"geode": "6.2.1",
 	"gd": {
 		"win": "2.2081",
-		"android": "2.2081",
+		"android": "2.2091",
 		"mac": "2.2081",
-		"ios": "2.2081"
+		"ios": "2.2091"
 	},
 	"version": "v2.2.2",
-	"id": "geode.custom-keybinds",
+	"id": "ichbaniegd.custom-keybinds",
 	"name": "Custom Keybinds",
 	"developer": "Geode Team",
 	"description": "Custom vanilla keybind support for Geode",
