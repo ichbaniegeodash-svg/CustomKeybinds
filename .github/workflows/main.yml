@@ -1,0 +1,45 @@
+name: Build Geode Mod
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build (${{ matrix.target }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: Android64
+            os: ubuntu-latest
+            flags: ""
+          - target: Android32
+            os: ubuntu-latest
+            flags: ""
+          - target: iOS
+            os: macos-latest
+            flags: ""
+          - target: Win64
+            os: windows-latest
+            flags: ""
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build with Geode
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: ${{ matrix.target }}
+          combine: false
+
+      - name: Upload built mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.target }}-geode
+          path: build/*.geode
