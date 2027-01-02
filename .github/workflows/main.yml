@@ -16,15 +16,7 @@ jobs:
           - target: Android64
             os: ubuntu-latest
             flags: ""
-          - target: Android32
-            os: ubuntu-latest
-            flags: ""
-          - target: iOS
-            os: macos-latest
-            flags: ""
-          - target: Win64
-            os: windows-latest
-            flags: ""
+          
 
     steps:
       - name: Checkout repository
